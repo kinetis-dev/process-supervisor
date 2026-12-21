@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.5 <8.7",
-        "kinetis/framework": "dev-main",
+        "kinetis/framework": "^1.39.0",
         "ext-pcntl": "*",
         "ext-posix": "*",
         "ext-sockets": "*",
@@ -35,12 +35,6 @@
     "extra": {
         "kinetis": {}
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../framework"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
